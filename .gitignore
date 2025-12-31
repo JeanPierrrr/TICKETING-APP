@@ -1,0 +1,24 @@
+﻿# Fichiers SÉNÉGAL/Windows spécifiques
+Thumbs.db
+Desktop.ini
+*.senegal  # si vous avez des fichiers locaux spécifiques
+
+# Dependencies - NE PAS PUSHER (très volumineux!)
+node_modules/
+.next/
+dist/
+
+# Fichiers sensibles - IMPORTANT!
+.env
+.env.local
+config.ini
+*.pem
+*.key
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+{
+  "name": "ticketing-app",
+  "version": "1.0.0",
+  "description": "Ticketing Application",
+  "scripts": {
+    "dev": "npm run dev --workspace=backend & npm run dev --workspace=frontend-web",
+    "start:backend": "npm run dev --workspace=backend",
+    "start:frontend": "npm run dev --workspace=frontend-web"
+  },
+  "dependencies": {
+    "next": "^16.1.1"
+  },
+  "workspaces": [
+    "backend",
+    "frontend-web"
+  ]
+}

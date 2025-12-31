@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Ticketing App",
+    "slug": "ticketing-app",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "package": "com.ticketing.app"
+    },
+    "web": {
+    },
+    "plugins": [
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan barcodes."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
